@@ -1,0 +1,6 @@
+{
+  "name": "UniAtlas",
+  "description": "Global university and college searchbase with admissions requirements, country guides, eligibility matcher, shortlist checklists, and side-by-side comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
